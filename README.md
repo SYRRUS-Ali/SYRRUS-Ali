@@ -1,113 +1,87 @@
-<div align="center">
+# Ali Makhmud
 
-# Ali Makhmud — SYRRUS-Ali
+```diff
++ ali@syrrus:~$ ./profile
 
-### Information Security Student | DevSecOps & Security Automation
+                 ,,,,,,.,,,
+               ,......     .                 ali@syrrus
+             ,,..:+++;;+;:,..                ----------
+            :,:+1#%%##1011*+:,
+            ::;0%%%%##00111+=:               ROLE     Information Security Student
+            ::;*##%@%#11011+1=               UNI      Moscow Polytechnic University
+            :;=0##10=+1*=;:,;=               FOCUS    Application Security
+            ;+=#1=++,;*1=,:,:+;                       Security Testing & Research
+            101##000101%#;;++=+
+           :111#%%%##1101=;++*+              PROJECT  Bantis
+            +##0######00+::;==               LAB      Detection & incident review
+            :+=*11##1111=;:;=+               STACK    Python / Linux / Docker
+             :,+1110101=;:;;=                TOOLS    Wireshark / Burp Suite / Nmap
+              ::11111##11++=
+               :10*++==+;:;                  ORCID    0009-0008-1402-8617
+               11##11=:,:,:
+              101##010+::::: +1
+           1111=110111=;++:,;;;;+=
+       01===101=1#1010=*=+=+++;;;++++=
+   ===========1=@@%%#10#1#@@++++++==+++++
+ 0=====0101==01=@@@@@@@@@@@0+====++=====++
+ 1=111======111=@@@@@@@@@@@==+===+====++++
 
-![Student](https://img.shields.io/badge/status-Information%20Security%20Student-00C9FF?style=for-the-badge&labelColor=0D1117)
-![Focus](https://img.shields.io/badge/focus-DevSecOps-2EC4B6?style=for-the-badge&labelColor=0D1117)
-![Location](https://img.shields.io/badge/based%20in-Moscow%2C%20Russia-00C9FF?style=for-the-badge&labelColor=0D1117)
++ [status] Bantis: in progress
+```
 
-</div>
+## `ali@syrrus:~$ cat about.txt`
 
-<br/>
+I study **Information Security** at **Moscow Polytechnic University**. My
+projects focus on application security, network traffic analysis, and security
+monitoring. I also co-author research on security engineering for educational
+software and accessible learning tools.
 
-### 🧭 About Me
+## `ali@syrrus:~$ ls ~/projects`
 
-- 🎓 4th-year student in **Information Security** — Moscow Polytechnic University
-- 🔐 Focused on **DevSecOps** and security automation
-- 🧩 Working on practical, hands-on security projects
-- 📄 Co-author of published research on secure, inclusive educational technology — see my [ORCID](https://orcid.org/0009-0008-1402-8617)
-- 🌱 Continuously building and improving my technical skills
+### [Bantis](https://github.com/SYRRUS-Ali/Bantis) · Flagship project
 
----
+A self-hosted security lab built with Docker Compose. Bantis correlates events
+into incidents, displays supporting evidence in a local dashboard, and provides
+an optional AI copilot for analyst review.
 
-### 📜 Certifications
+- **[monitor-alert-tool](https://github.com/SYRRUS-Ali/monitor-alert-tool)** ·
+  Linux system monitoring with threshold-based alerts and Telegram notifications.
+- **[cicd-pipeline-demo](https://github.com/SYRRUS-Ali/cicd-pipeline-demo)** ·
+  GitHub Actions pipeline with static analysis, secret and dependency scanning,
+  container publishing, blue-green deployment, and manual rollback.
+- **[compose-multiservice-app](https://github.com/SYRRUS-Ali/compose-multiservice-app)** ·
+  Docker Compose application with a REST API, PostgreSQL, JWT authentication,
+  and Redis caching.
+- **[k8s-deployment-demo](https://github.com/SYRRUS-Ali/k8s-deployment-demo)** ·
+  Kubernetes deployment demo with autoscaling, Ingress with TLS, configuration,
+  and health probes.
 
-<div align="center">
+## `ali@syrrus:~$ cat publications.txt`
 
-<a href="https://www.credly.com/badges/662ebad3-38b0-489e-8037-4b19cec4a336/public_url" target="_blank">
-<img src="https://images.credly.com/images/50b96632-6cbb-40b7-ac0e-b83f49ff7f94/linkedin_thumb_image.png" width="300"/>
+### 2026
+
+- **[Integrating Information Security and Systems Engineering into a Multilingual Sign Language Learning Game](https://doi.org/10.26102/2310-6018/2026.59.8.014)**  
+  *Modeling, Optimization and Information Technology*, 14(8).
+- **[Development of the Multilingual Sign Language Learning Game for Interactive Education](https://next.injoit.org/index.php/j1/article/view/2427/0)**  
+  *International Journal of Open Information Technologies*, 14(2), 128–133.
+
+### 2025
+
+- **[Разработка политики информационной безопасности для образовательной игры](https://library.bmstu.ru/Catalog/Details/610568)**  
+  *Русский инженер*, Third International Congress, Book of Abstracts, pp. 184–185.
+- **[Multilingual Sign Language Dictionary Development for Clinical Use](https://ieeexplore.ieee.org/document/10970922)**  
+  *IEEE REEPE 2025*.
+
+[ORCID](https://orcid.org/0009-0008-1402-8617) ·
+[Google Scholar](https://scholar.google.com/citations?user=QKswj3YAAAAJ) ·
+[ResearchGate](https://www.researchgate.net/profile/Ali-Makhmud) ·
+[OpenAlex](https://openalex.org/authors/a5117519066)
+
+## `ali@syrrus:~$ cat credentials.txt`
+
+<a href="https://www.credly.com/badges/662ebad3-38b0-489e-8037-4b19cec4a336/public_url">
+  <img src="https://images.credly.com/images/50b96632-6cbb-40b7-ac0e-b83f49ff7f94/linkedin_thumb_image.png" alt="IBM SkillsBuild Cybersecurity Fundamentals badge. Click to verify on Credly." width="350">
 </a>
 
-*Verified digital credential — click badge to view*
+[IBM SkillsBuild — Cybersecurity Fundamentals](https://www.credly.com/badges/662ebad3-38b0-489e-8037-4b19cec4a336/public_url)
 
-</div>
-
-**[IBM SkillsBuild — Cybersecurity Fundamentals](https://www.credly.com/badges/662ebad3-38b0-489e-8037-4b19cec4a336/public_url)**
-*Verified digital credential — click badge to view*
-
-</div>
-
----
-
-### 🧰 Skills & Tools
-
-**Languages**
-
-![Python](https://img.shields.io/badge/-Python-0D1117?style=for-the-badge&logo=python&logoColor=00C9FF)
-![Bash](https://img.shields.io/badge/-Bash-0D1117?style=for-the-badge&logo=gnubash&logoColor=00C9FF)
-![HTML5](https://img.shields.io/badge/-HTML5-0D1117?style=for-the-badge&logo=html5&logoColor=2EC4B6)
-![CSS3](https://img.shields.io/badge/-CSS3-0D1117?style=for-the-badge&logo=css3&logoColor=00C9FF)
-![JavaScript](https://img.shields.io/badge/-JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=2EC4B6)
-
-**Operating Systems**
-
-![Windows](https://img.shields.io/badge/-Windows-0D1117?style=for-the-badge&logo=windows&logoColor=2EC4B6)
-![Linux](https://img.shields.io/badge/-Linux-0D1117?style=for-the-badge&logo=linux&logoColor=00C9FF)
-
-**Security Tools**
-
-![Burp Suite](https://img.shields.io/badge/-Burp_Suite-0D1117?style=for-the-badge&logo=burpsuite&logoColor=2EC4B6)
-![Wireshark](https://img.shields.io/badge/-Wireshark-0D1117?style=for-the-badge&logo=wireshark&logoColor=00C9FF)
-![Nmap](https://img.shields.io/badge/-Nmap-0D1117?style=for-the-badge&logo=nmap&logoColor=2EC4B6)
-![Metasploit](https://img.shields.io/badge/-Metasploit-0D1117?style=for-the-badge&logo=metasploit&logoColor=00C9FF)
-
-**DevOps & Infrastructure**
-
-![Docker](https://img.shields.io/badge/-Docker-0D1117?style=for-the-badge&logo=docker&logoColor=00C9FF)
-![Git](https://img.shields.io/badge/-Git-0D1117?style=for-the-badge&logo=git&logoColor=2EC4B6)
-![GitHub Actions](https://img.shields.io/badge/-GitHub_Actions-0D1117?style=for-the-badge&logo=githubactions&logoColor=00C9FF)
-
-**Other**
-
-![VirtualBox](https://img.shields.io/badge/-VirtualBox-0D1117?style=for-the-badge&logo=virtualbox&logoColor=2EC4B6)
-
----
-
-### 🚀 Projects
-
-**⚙️ [cicd-pipeline-demo](https://github.com/SYRRUS-Ali/cicd-pipeline-demo)**
-Security-first CI/CD pipeline on GitHub Actions — SAST, secret scanning, dependency scanning, GHCR publishing, blue-green deployment, and manual rollback. `v1.0.0`
-
-**🐳 [compose-multiservice-app](https://github.com/SYRRUS-Ali/compose-multiservice-app)**
-Multi-service application with a REST API, PostgreSQL database, JWT authentication, and Redis caching, orchestrated with Docker Compose. `v1.0`
-
-**📡 [monitor-alert-tool](https://github.com/SYRRUS-Ali/monitor-alert-tool)**
-Dependency-free Linux system monitor with threshold-based alerting and Telegram Bot notifications, running on a cron schedule inside Docker. `v1.1.0`
-
-**☸️ [k8s-deployment-demo](https://github.com/SYRRUS-Ali/k8s-deployment-demo)**
-Production-style Kubernetes deployment with autoscaling (HPA), Ingress + TLS, ConfigMaps/Secrets, and health probes. `v1.0.0`
-
-**🛡️ [Bantis](https://github.com/SYRRUS-Ali/Bantis) — Flagship Project**
-Self-hosted security platform combining a SOC-in-a-box, supply-chain attack simulation, and an AI security copilot with human-in-the-loop controls. `In progress`
-
----
-
-### 📊 GitHub Stats
-
-<div align="center">
-<img src="https://raw.githubusercontent.com/SYRRUS-Ali/SYRRUS-Ali/main/metrics.svg" width="50%"/>
-</div>
-
----
-
-### 📫 Connect With Me
-
-<div align="center">
-
-[![Telegram](https://img.shields.io/badge/-Telegram-0D1117?style=for-the-badge&logo=telegram&logoColor=00C9FF)](https://t.me/ali_makhmud7)
-[![ResearchGate](https://img.shields.io/badge/-ResearchGate-0D1117?style=for-the-badge&logo=researchgate&logoColor=2EC4B6)](https://www.researchgate.net/profile/Ali-Makhmud)
-[![ORCID](https://img.shields.io/badge/-ORCID-0D1117?style=for-the-badge&logo=orcid&logoColor=00C9FF)](https://orcid.org/0009-0008-1402-8617)
-
-</div>
