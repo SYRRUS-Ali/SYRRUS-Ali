@@ -36,6 +36,7 @@ projects focus on application security, network traffic analysis, and security
 monitoring. I also co-author research on security engineering for educational
 software and accessible learning tools.
 
+[Portfolio](https://ali-makhmud.ru/) — projects, publications, and hands-on labs.
 ## `ali@syrrus:~$ ls ~/projects`
 
 ### [Bantis](https://github.com/SYRRUS-Ali/Bantis) · Flagship project
